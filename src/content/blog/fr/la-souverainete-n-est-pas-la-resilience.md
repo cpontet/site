@@ -105,7 +105,7 @@ moins, le score de portabilité est plafonné à 4, quoi qu’en disent les autr
 
 Placez les deux scores sur deux axes, et chaque système tombe dans l’une de quatre cases.
 
-| | **Faible portabilité** | **Forte portabilité** |
+| Souveraineté / portabilité | **Faible portabilité** | **Forte portabilité** |
 | --- | --- | --- |
 | **Forte souveraineté** | **Souverain mais fragile.** Moderniser pour la portabilité. | **Souverain et portable.** Maintenir, et en faire le modèle de référence. |
 | **Faible souveraineté** | **Enfermé et exposé.** Migrer ou remplacer, en urgence. | **Portable mais exposé.** Le déménagement le plus simple : changer de fournisseur. |

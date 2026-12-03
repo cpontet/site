@@ -99,7 +99,7 @@ other dimensions say.
 
 Put the two scores on two axes and each system lands in one of four places.
 
-| | **Low portability** | **High portability** |
+| Sovereignty / portability | **Low portability** | **High portability** |
 | --- | --- | --- |
 | **High sovereignty** | **Sovereign but brittle.** Modernise for portability. | **Sovereign and portable.** Maintain, and use as the reference pattern. |
 | **Low sovereignty** | **Locked in and exposed.** Migrate or replace, urgently. | **Portable but exposed.** The easiest move: change provider. |

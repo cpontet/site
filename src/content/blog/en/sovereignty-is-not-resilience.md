@@ -4,7 +4,7 @@ description: 'A sovereign system you cannot leave is still fragile. Why I score 
 date: '2026-12-03'
 lang: en
 tags: [digital-sovereignty, sovereign-cloud, resilience, portability, public-sector]
-draft: true
+draft: false
 translationOf: fr/la-souverainete-n-est-pas-la-resilience
 ---
 

@@ -4,7 +4,7 @@ description: 'Un système souverain que l’on ne peut pas quitter reste fragile
 date: '2026-12-03'
 lang: fr
 tags: [digital-sovereignty, sovereign-cloud, resilience, portability, public-sector]
-draft: true
+draft: false
 translationOf: en/sovereignty-is-not-resilience
 ---
 

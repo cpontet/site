@@ -4,7 +4,7 @@ description: 'You cannot order a team to write better code. What I have learnt f
 date: '2026-12-10'
 lang: en
 tags: [technical-excellence, cto, craftsmanship, agile-coaching]
-draft: true
+draft: false
 translationOf: fr/excellence-technique-sans-mandat
 ---
 

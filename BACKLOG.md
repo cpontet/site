@@ -21,7 +21,7 @@
 | 2026-11-19 | ~~EuroStack: what was asked for, and what Europe delivered~~ (published 2026-11-19) | Sovereignty              | Published             |
 | 2026-11-26 | ~~Story mapping a backlog in a day (Restena My.lu)~~ (published 2026-11-26) | Facilitation             | Published             |
 | 2026-12-03 | ~~Sovereignty is not resilience (DAS)~~ (published 2026-12-03) | Sovereignty + Cloud      | Published             |
-| 2026-12-10 | Technical excellence without a mandate                   | CTO                      | Draft EN/FR, to review |
+| 2026-12-10 | ~~Technical excellence without a mandate~~ (published 2026-12-10) | CTO                      | Published             |
 | 2026-12-17 | A landing zone in Bicep: what goes in the first sprint   | Cloud                    | Draft EN/FR, TODO(cedric) on network choices |
 | 2027-01-07 | Domain-Driven Design for coding agents                   | DDD + Agentic            | Draft EN/FR, to review |
 

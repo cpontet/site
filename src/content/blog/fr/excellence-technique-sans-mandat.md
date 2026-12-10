@@ -4,7 +4,7 @@ description: 'On ne peut pas ordonner à une équipe d’écrire du meilleur cod
 date: '2026-12-10'
 lang: fr
 tags: [technical-excellence, cto, craftsmanship, agile-coaching]
-draft: true
+draft: false
 translationOf: en/technical-excellence-without-a-mandate
 ---
 

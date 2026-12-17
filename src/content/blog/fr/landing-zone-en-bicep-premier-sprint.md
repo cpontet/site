@@ -4,7 +4,7 @@ description: 'Le premier sprint d’une plateforme cloud décide de ce qui sera 
 date: '2026-12-17'
 lang: fr
 tags: [cloud-architecture, azure, infrastructure-as-code, public-sector]
-draft: true
+draft: false
 translationOf: en/landing-zone-in-bicep-first-sprint
 ---
 
